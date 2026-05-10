@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Aura",
+    "slug": "aura-wellness",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.aura.wellness",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Aura uses your location to provide personalized weather and route suggestions.",
+        "NSMotionUsageDescription": "Aura uses motion data to track your activity and provide wellness insights."
+      }
+    },
+    "android": {
+      "package": "com.aura.wellness",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "ACTIVITY_RECOGNITION"]
+    }
+  }
+}
